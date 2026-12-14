@@ -310,7 +310,7 @@ header[data-testid="stHeader"] {
   --card-3d-hover: 0 26px 56px -10px rgba(15, 118, 110, 0.22), 0 10px 24px -4px rgba(0, 0, 0, 0.05), inset 0 1px 1px rgba(255, 255, 255, 1);
 }
 
-html, body, #MainMenu, header[data-testid="stHeader"], [data-testid="stToolbar"], footer {
+#MainMenu, header[data-testid="stHeader"], [data-testid="stToolbar"], footer {
     visibility: hidden !important;
     height: 0 !important;
 }
@@ -2952,7 +2952,7 @@ def render_landing_and_auth():
     overflow-x: hidden;
 }
 [data-testid="stMainBlockContainer"], .block-container {
-    padding-top: 1.25rem !important;
+    padding-top: 3.5rem !important;
     padding-bottom: 3.5rem !important;
     max-width: 1220px !important;
 }
