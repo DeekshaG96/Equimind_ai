@@ -3479,7 +3479,7 @@ table tbody tr:hover td {
                 """
                 <div class="equi-portal-banner">
                     <div class="equi-portal-title">Employee Sign In</div>
-                    <p class="equi-portal-desc">Sign in with your work or Google email. New accounts provision immediately (k ≥ 5 org privacy).</p>
+                    <p class="equi-portal-desc">Sign in with your work or Google email. New accounts provision immediately.</p>
                 </div>
                 """,
                 unsafe_allow_html=True,
