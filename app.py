@@ -2937,7 +2937,7 @@ def _render_google_signin_button(key_suffix: str) -> None:
         _ = key_suffix
 
 
-():
+def render_landing_and_auth():
     """Render EquiMind's elegant, high-aesthetic executive wellness access sanctuary."""
     _handle_google_oauth_callback()
     st.markdown("""
