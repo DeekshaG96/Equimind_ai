@@ -172,12 +172,6 @@ CUSTOM_CSS = """<style>
   visibility: hidden !important;
   height: 0 !important;
 }
-header[data-testid="stHeader"] {
-  background: rgba(250, 248, 244, 0.96) !important;
-  border-bottom: 1px solid #e9e4da !important;
-  height: 3.25rem !important;
-  z-index: 99 !important;
-}
 
 /* Custom Minimalist Silk Scrollbar */
 ::-webkit-scrollbar {
