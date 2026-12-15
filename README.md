@@ -13,8 +13,8 @@
   <img src="https://img.shields.io/badge/3D_WebGL-Three.js-000000?logo=three.js&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-16+-336791?logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/NLP-DistilBERT_Emotion-FFA800?logo=huggingface&logoColor=white" alt="Transformers" />
-  <a href="https://github.com/DeekshaG96/AI_Based_Employee_Wellness_Management_Platform/actions">
-    <img src="https://img.shields.io/badge/CI-34%20Passing-brightgreen?logo=github-actions&logoColor=white" alt="CI Status" />
+  <a href="https://github.com/DeekshaG96/Equimind_ai/actions">
+    <img src="https://img.shields.io/badge/CI-50%20Passing-brightgreen?logo=github-actions&logoColor=white" alt="CI Status" />
   </a>
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
 </p>
@@ -118,8 +118,8 @@ The multi-label classification pipeline is evaluated against **5,427 held-out te
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/DeekshaG96/AI_Based_Employee_Wellness_Management_Platform.git
-   cd AI_Based_Employee_Wellness_Management_Platform
+   git clone https://github.com/DeekshaG96/Equimind_ai.git
+   cd Equimind_ai
    ```
 
 2. **Configure Environment**:
@@ -204,7 +204,7 @@ All authenticated endpoints require Bearer token authentication:
 The repository enforces strict code quality and test coverage via GitHub Actions CI:
 
 ```bash
-# Execute unit, integration, and yoga remedy test suite (34 core tests)
+# Execute unit, integration, and yoga remedy test suite (50 core tests)
 pytest tests/test_yoga.py tests/test_new_functions.py tests/test_pipeline.py -v
 
 # Run Ruff linter and style verification
@@ -216,7 +216,7 @@ All commits pushed to `main` undergo automated matrix validation across **Python
 - Automated dependency bootstrap
 - NLTK corpora verification
 - Ruff code linting & PEP 8 compliance
-- Full 34-test Pytest test suite execution
+- Full 50-test Pytest test suite execution
 
 ---
 
