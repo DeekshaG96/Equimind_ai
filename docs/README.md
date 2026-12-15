@@ -1,13 +1,13 @@
-# MoodMentor | Workplace Wellness & Affective Intelligence Portal
+# EquiMind (`Equimind_ai`) | Static Companion Web Portal
 
-Welcome to the **MoodMentor Interactive Web Portal**. This is an award-winning, responsive, animated wellness application designed for employees and workforce leadership.
+Welcome to the **EquiMind Static Companion Web Portal** (`docs/index.html`), part of the [EquiMind (`Equimind_ai`)](https://github.com/DeekshaG96/Equimind_ai) platform (live Streamlit app: [https://equimind.streamlit.app/](https://equimind.streamlit.app/)). This is a responsive, animated client-side wellness portal designed for employees and workforce leadership.
 
 ---
 
-### What's Inside:
+### What's Inside (`docs/index.html`):
 1. **Real-Time Mood Analyzer**: Interactive text reflection analyzer with live VADER sentiment compound meter, fine-grained multi-label emotion telemetry (Joy, Gratitude, Pride, Stress, Fatigue, Frustration), and personalized CBT action steps.
 2. **Animated Mascot ("Aura")**: An animated SVG companion whose facial expression, breathing rate, and glowing aura dynamically react to employee sentiment.
-3. **SomaSanctuary Breathwork & Audio**: 
+3. **SomaSanctuary Breathwork & Audio**:
    - Stanford Protocol Box Breathing visual pacer (4s Inhale, 4s Hold, 4s Exhale, 4s Pause) with expanding glow.
    - Procedural Web Audio API sound generator with zero external network downloads (Gentle Rain, Ocean Tide, 432Hz Tibetan Singing Bowl, Binaural Zen Drone).
    - Interactive 5-4-3-2-1 Sensory Grounding checklist.
@@ -18,10 +18,9 @@ Welcome to the **MoodMentor Interactive Web Portal**. This is an award-winning, 
 ---
 
 ### How to Run:
-- **Direct Launch**: Simply double-click `index.html` in any modern web browser (Chrome, Edge, Firefox, Safari).
+- **Direct Launch**: Simply open `docs/index.html` in any modern web browser (Chrome, Edge, Firefox, Safari).
 - **Local Server (Optional)**:
   ```bash
   python -m http.server 3000
   ```
   Then open `http://localhost:3000` in your browser.
-
